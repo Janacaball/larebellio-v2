@@ -1,0 +1,14 @@
+[
+{"id":"figura","titol":"Noia","tipus":"La figura humana","alt":"Il·lustració d'una noia amb expressió serena, cabell llarg i tons crema i rosa",
+ "cartella":"Noia, 2026. Tècnica mixta.",
+ "pistes":["Sembla tranquil·la. Massa tranquil·la.","Els seus ulls han seguit el teu cursor.","Colpeja el marc des de dins.","Ha sortit del marc i et mira enfadada."]},
+{"id":"gat","titol":"El Gat","tipus":"L'animal","alt":"Il·lustració d'un gat color crema amb detalls rosats que et mira",
+ "cartella":"El Gat, 2026. Aquarel·la digital.",
+ "pistes":["Un gat adorable.","Les orelles s'han mogut.","Té el pèl eriçat i les orelles cap enrere.","S'ha escapat. Segueix les petjades."]},
+{"id":"silenci","titol":"Silenci","tipus":"L'obra tipogràfica","alt":"Quadre tipogràfic amb la paraula SILENCI en lletres ordenades",
+ "cartella":"Silenci, 2026. Tipografia sobre tela.",
+ "pistes":["Cada lletra al seu lloc.","Una lletra s'ha girat.","Les lletres canvien de mida.","Ara diu PROU."]},
+{"id":"abstracte","titol":"Formes","tipus":"L'obra abstracta","alt":"Composició abstracta de cercles i formes orgàniques en tons marrons, crema i rosa",
+ "cartella":"Formes, 2026. Oli.",
+ "pistes":["Una composició equilibrada.","Un cercle s'ha mogut.","Les formes surten dels seus límits.","Ocupen la sala sencera."]}
+]
